@@ -2,6 +2,14 @@
 
 A PowerShell utility that queries GlazeWM's focused window (`glazewm query focused`) and shows its `Process`, `Class`, and `Title` in a small window with a read-only text box.
 
+This utility supports Windows only.
+
+## How it works
+
+![Focus a window → query GlazeWM → view and copy details](docs/workflow.svg)
+
+[Editable Excalidraw source](docs/workflow.excalidraw)
+
 ## Installation
 
 Run from the project directory:
@@ -31,7 +39,7 @@ Add the hotkey to your existing `keybindings` list:
 ```yaml
 keybindings:
   - commands:
-      - 'shell-exec --hide-window powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "%LOCALAPPDATA%\GlazeWMWindowInfo\glazewm-window-info.ps1"'
+      - 'shell-exec --hide-window powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%LOCALAPPDATA%\GlazeWMWindowInfo\glazewm-window-info.ps1"'
     bindings: ['ctrl+alt+i']
 ```
 
