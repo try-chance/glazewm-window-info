@@ -10,6 +10,22 @@ This utility supports Windows only.
 
 [Editable Excalidraw source](docs/workflow.excalidraw)
 
+## Window Spy as an alternative
+
+For occasional lookups, you can use **Window Spy** from [AutoHotkey v2](https://www.autohotkey.com/) and skip this utility's installation and hotkey setup.
+
+Open **AutoHotkey Dash** and select **Window spy**. With **Follow Mouse** checked, hover over the target window. Hold `Ctrl` or `Shift` to pause updates while you copy the values.
+
+Use the first three lines under **Window Title, Class and Process** for your GlazeWM rules.
+
+| Window Spy | GlazeWM field | Example |
+| --- | --- | --- |
+| First line | `window_title` | `AutoHotkey Dash` |
+| Value after `ahk_class` | `window_class` | `AutoHotkeyGUI` |
+| Value after `ahk_exe`, without the `.exe` suffix | `window_process` | `AutoHotkeyUX.exe` → `AutoHotkeyUX` |
+
+[Window Spy walkthrough with screenshots (in Chinese)](https://zhuanlan.zhihu.com/p/2116638518269301338)
+
 ## Installation
 
 Run from the project directory:
